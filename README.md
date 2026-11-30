@@ -25,7 +25,7 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 | Project | What it shows | Status |
 |---|---|---|
 | [igaming-wallet-mock](https://github.com/alex-druz/igaming-wallet-mock) | Python mock of a seamless wallet API: auth, bet, win, refund, HMAC request signatures, idempotency, timeout simulation; 10 pytest tests in GitHub Actions | ✅ v1 live |
-| [api-testing-postman](https://github.com/alex-druz/api-testing-postman) | Postman collection for the mock: HMAC signing in a pre-request script, chained requests, tests on every response | 🚧 v1 live, Newman CI next |
+| [api-testing-postman](https://github.com/alex-druz/api-testing-postman) | Postman collection for the mock: HMAC signing in a pre-request script, chained requests, tests on every response; runs in GitHub Actions with Newman | ✅ v1 live |
 | `sql-practice` | iGaming schema and data checks: bets vs balance, duplicate transactions | 📋 planned |
 | `playwright-tests` | API and UI tests in TypeScript | 📋 planned |
 | `n8n-workflows` | Automation workflows | 📋 planned |
@@ -39,6 +39,12 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 [![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)](https://www.postman.com)
 [![Swagger](https://img.shields.io/badge/Swagger%2FOpenAPI-85EA2D?logo=swagger&logoColor=black)](https://swagger.io)
 [![DevTools](https://img.shields.io/badge/Chrome_DevTools-4285F4?logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/devtools)
+
+**Testing & CI**
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org)
+[![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)](https://pytest.org)
+[![Newman](https://img.shields.io/badge/Newman-FF6C37?logo=postman&logoColor=white)](https://github.com/postmanlabs/newman)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/features/actions)
 
 **Logs, monitoring & data**
 [![Grafana](https://img.shields.io/badge/Grafana_%2F_Loki-F46800?logo=grafana&logoColor=white)](https://grafana.com/oss/loki/)
