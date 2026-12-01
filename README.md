@@ -26,7 +26,7 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 |---|---|---|
 | [igaming-wallet-mock](https://github.com/alex-druz/igaming-wallet-mock) | Python mock of a seamless wallet API: auth, bet, win, refund, HMAC request signatures, idempotency, timeout simulation; 10 pytest tests in GitHub Actions | ✅ v1 live |
 | [api-testing-postman](https://github.com/alex-druz/api-testing-postman) | Postman collection for the mock: HMAC signing in a pre-request script, chained requests, tests on every response; runs in GitHub Actions with Newman | ✅ v1 live |
-| `sql-practice` | iGaming schema and data checks: bets vs balance, duplicate transactions | 📋 planned |
+| [sql-practice](https://github.com/alex-druz/sql-practice) | PostgreSQL tasks on an iGaming wallet database: aggregations, window functions, bets vs balance reconciliation, duplicate transactions | 🚧 in progress |
 | `playwright-tests` | API and UI tests in TypeScript | 📋 planned |
 | `n8n-workflows` | Automation workflows | 📋 planned |
 | `ai-qa-tools` | Small AI helpers for QA | 📋 planned |
