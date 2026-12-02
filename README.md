@@ -26,7 +26,7 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 |---|---|---|
 | [igaming-wallet-mock](https://github.com/alex-druz/igaming-wallet-mock) | Python mock of a seamless wallet API: auth, bet, win, refund, HMAC request signatures, idempotency, timeout simulation; 10 pytest tests in GitHub Actions | ✅ v1 live |
 | [api-testing-postman](https://github.com/alex-druz/api-testing-postman) | Postman collection for the mock: HMAC signing in a pre-request script, chained requests, tests on every response; runs in GitHub Actions with Newman | ✅ v1 live |
-| [sql-practice](https://github.com/alex-druz/sql-practice) | PostgreSQL tasks on an iGaming wallet database: aggregations, window functions, bets vs balance reconciliation, duplicate transactions | 🚧 in progress |
+| [sql-practice](https://github.com/alex-druz/sql-practice) | PostgreSQL tasks on an iGaming wallet database: joins, aggregations, `HAVING`; every query checked against its expected result in GitHub Actions. Next: balance reconciliation, duplicate transactions, window functions | ✅ v1 live |
 | `playwright-tests` | API and UI tests in TypeScript | 📋 planned |
 | `n8n-workflows` | Automation workflows | 📋 planned |
 | `ai-qa-tools` | Small AI helpers for QA | 📋 planned |
@@ -49,7 +49,7 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 **Logs, monitoring & data**
 [![Grafana](https://img.shields.io/badge/Grafana_%2F_Loki-F46800?logo=grafana&logoColor=white)](https://grafana.com/oss/loki/)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes_(health_checks)-326CE5?logo=kubernetes&logoColor=white)
-[![SQL](https://img.shields.io/badge/SQL-4479A1?logo=databricks&logoColor=white)](https://en.wikipedia.org/wiki/SQL)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org)
 [![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=white)](https://www.snowflake.com)
 [![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black)](https://www.microsoft.com/power-platform/products/power-bi)
 
