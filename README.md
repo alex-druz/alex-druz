@@ -27,7 +27,7 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 | [igaming-wallet-mock](https://github.com/alex-druz/igaming-wallet-mock) | Python mock of a seamless wallet API: auth, bet, win, refund, HMAC request signatures, idempotency, timeout simulation; 10 pytest tests in GitHub Actions | ✅ v1 live |
 | [api-testing-postman](https://github.com/alex-druz/api-testing-postman) | Postman collection for the mock: HMAC signing in a pre-request script, chained requests, tests on every response; runs in GitHub Actions with Newman | ✅ v1 live |
 | [sql-practice](https://github.com/alex-druz/sql-practice) | PostgreSQL tasks on an iGaming wallet database: joins, aggregations, `HAVING`; every query checked against its expected result in GitHub Actions. Next: balance reconciliation, duplicate transactions, window functions | ✅ v1 live |
-| `playwright-tests` | API and UI tests in TypeScript | 📋 planned |
+| [playwright-tests](https://github.com/alex-druz/playwright-tests) | Playwright tests in TypeScript: API tests for the wallet mock with HMAC-signed requests and a reset fixture; UI tests next | 🚧 in progress |
 | `n8n-workflows` | Automation workflows | 📋 planned |
 | `ai-qa-tools` | Small AI helpers for QA | 📋 planned |
 
@@ -44,6 +44,8 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org)
 [![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)](https://pytest.org)
 [![Newman](https://img.shields.io/badge/Newman-FF6C37?logo=postman&logoColor=white)](https://github.com/postmanlabs/newman)
+[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/features/actions)
 
 **Logs, monitoring & data**
@@ -66,8 +68,6 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 [![RAG](https://img.shields.io/badge/RAG-555555)](https://en.wikipedia.org/wiki/Retrieval-augmented_generation)
 [![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)](https://claude.ai)
 [![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?logo=openai&logoColor=white)](https://chatgpt.com)
-[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 
 ## 📚 Currently learning
 
