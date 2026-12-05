@@ -20,16 +20,18 @@ troubleshooting, QA sign-off and production releases.
 
 ## 🛠️ What I'm building here
 
-Small, working projects around one idea: **a mock iGaming wallet API and everything you need to test it.**
+Small, working projects around one idea: **a mock iGaming wallet API and everything you need to test, monitor and support it.**
 
 | Project | What it shows | Status |
 |---|---|---|
 | [igaming-wallet-mock](https://github.com/alex-druz/igaming-wallet-mock) | Python mock of a seamless wallet API: auth, bet, win, refund, HMAC request signatures, idempotency, timeout simulation; 10 pytest tests in GitHub Actions | ✅ v1 live |
 | [api-testing-postman](https://github.com/alex-druz/api-testing-postman) | Postman collection for the mock: HMAC signing in a pre-request script, chained requests, tests on every response; runs in GitHub Actions with Newman | ✅ v1 live |
 | [sql-practice](https://github.com/alex-druz/sql-practice) | PostgreSQL tasks on an iGaming wallet database: joins, aggregations, `HAVING`; every query checked against its expected result in GitHub Actions. Next: balance reconciliation, duplicate transactions, window functions | ✅ v1 live |
-| [playwright-tests](https://github.com/alex-druz/playwright-tests) | Playwright tests in TypeScript: API tests for the wallet mock with HMAC-signed requests and a reset fixture; UI tests next | 🚧 in progress |
-| `n8n-workflows` | Automation workflows | 📋 planned |
-| `ai-qa-tools` | Small AI helpers for QA | 📋 planned |
+| [playwright-tests](https://github.com/alex-druz/playwright-tests) | Playwright tests in TypeScript: 13 API tests for the wallet mock (HMAC signing, idempotency, refunds, timeouts) in GitHub Actions; UI tests with Page Objects next | 🚧 in progress |
+| `wallet-monitoring` | Troubleshooting the wallet through logs: structured JSON logs, Loki + Grafana in Docker Compose, a dashboard and real-life incidents taken apart step by step; the same queries for AWS CloudWatch Logs Insights | 📋 planned |
+| `integration-playbook` | How to onboard an operator: OpenAPI spec of the wallet, sequence diagrams, error codes, onboarding checklist and an incident runbook | 📋 planned |
+| `n8n-workflows` | Automation around the wallet: a scheduled balance reconciliation report, alerts when timeouts grow | 📋 planned |
+| `ai-qa-tools` | AI helpers with the Claude API: explain a failed round from its logs, draft test cases from the OpenAPI spec, answer integration questions from the docs (RAG) | 📋 planned |
 
 <!-- TODO: turn each name into a link when the repo exists, update the status -->
 
