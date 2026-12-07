@@ -27,7 +27,7 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 | [igaming-wallet-mock](https://github.com/alex-druz/igaming-wallet-mock) | Python mock of a seamless wallet API: auth, bet, win, refund, HMAC request signatures, idempotency, timeout simulation; 10 pytest tests in GitHub Actions | ✅ v1 live |
 | [api-testing-postman](https://github.com/alex-druz/api-testing-postman) | Postman collection for the mock: HMAC signing in a pre-request script, chained requests, tests on every response; runs in GitHub Actions with Newman | ✅ v1 live |
 | [sql-practice](https://github.com/alex-druz/sql-practice) | PostgreSQL tasks on an iGaming wallet database: joins, aggregations, `HAVING`; every query checked against its expected result in GitHub Actions. Next: balance reconciliation, duplicate transactions, window functions | ✅ v1 live |
-| [playwright-tests](https://github.com/alex-druz/playwright-tests) | Playwright tests in TypeScript: 13 API tests for the wallet mock (HMAC signing, idempotency, refunds, timeouts) in GitHub Actions; UI tests with Page Objects next | 🚧 in progress |
+| [playwright-tests](https://github.com/alex-druz/playwright-tests) | Playwright tests in TypeScript: 13 API tests for the wallet mock (HMAC signing, idempotency, refunds, timeouts) and 8 UI tests with Page Objects on a demo shop (login, cart, checkout totals); screenshot, video and trace on failure; all in GitHub Actions | ✅ v1 live |
 | `wallet-monitoring` | Troubleshooting the wallet through logs: structured JSON logs, Loki + Grafana in Docker Compose, a dashboard and real-life incidents taken apart step by step; the same queries for AWS CloudWatch Logs Insights | 📋 planned |
 | `integration-playbook` | How to onboard an operator: OpenAPI spec of the wallet, sequence diagrams, error codes, onboarding checklist and an incident runbook | 📋 planned |
 | `n8n-workflows` | Automation around the wallet: a scheduled balance reconciliation report, alerts when timeouts grow | 📋 planned |
@@ -73,6 +73,6 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 
 ## 📚 Currently learning
 
-Python · SQL (joins, window functions) · Playwright with TypeScript · n8n · API security (HMAC, OAuth, JWT)
+SQL window functions · Docker · Grafana and Loki · AWS CloudWatch Logs Insights · n8n · API security (OAuth, JWT)
 
 <!-- Move a tool from here to "Tools" when a repo shows you use it -->
