@@ -28,7 +28,7 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 | [api-testing-postman](https://github.com/alex-druz/api-testing-postman) | Postman collection for the mock: HMAC signing in a pre-request script, chained requests, tests on every response; runs in GitHub Actions with Newman | ✅ v1 live |
 | [sql-practice](https://github.com/alex-druz/sql-practice) | PostgreSQL tasks on an iGaming wallet database: joins, aggregations, `HAVING`; every query checked against its expected result in GitHub Actions. Next: balance reconciliation, duplicate transactions, window functions | ✅ v1 live |
 | [playwright-tests](https://github.com/alex-druz/playwright-tests) | Playwright tests in TypeScript: 13 API tests for the wallet mock (HMAC signing, idempotency, refunds, timeouts) and 8 UI tests with Page Objects on a demo shop (login, cart, checkout totals); screenshot, video and trace on failure; all in GitHub Actions | ✅ v1 live |
-| [wallet-monitoring](https://github.com/alex-druz/wallet-monitoring) | Troubleshooting the wallet through logs: the wallet and a fake game provider (with timeouts, 500s, retries, bad signatures) in Docker Compose; Grafana Alloy ships their JSON logs to Loki, searched in Grafana with LogQL. Next: a dashboard, incident write-ups, the same queries in AWS CloudWatch Logs Insights | 🚧 in progress |
+| [wallet-monitoring](https://github.com/alex-druz/wallet-monitoring) | Troubleshooting the wallet through logs: the wallet and a fake game provider (timeouts, 500s, retries, a rotated secret) in Docker Compose; Grafana Alloy → Loki → a Grafana dashboard; 4 incident write-ups from real logs (symptom → LogQL query → cause → action); the same queries for AWS CloudWatch Logs Insights; CI starts the whole stack and checks the logs arrive | ✅ v1 live |
 | `integration-playbook` | How to onboard an operator: OpenAPI spec of the wallet, sequence diagrams, error codes, onboarding checklist and an incident runbook | 📋 planned |
 | `n8n-workflows` | Automation around the wallet: a scheduled balance reconciliation report, alerts when timeouts grow | 📋 planned |
 | `ai-qa-tools` | AI helpers with the Claude API: explain a failed round from its logs, draft test cases from the OpenAPI spec, answer integration questions from the docs (RAG) | 📋 planned |
@@ -52,6 +52,7 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 
 **Logs, monitoring & data**
 [![Grafana](https://img.shields.io/badge/Grafana_%2F_Loki-F46800?logo=grafana&logoColor=white)](https://grafana.com/oss/loki/)
+[![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes_(health_checks)-326CE5?logo=kubernetes&logoColor=white)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org)
 [![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=white)](https://www.snowflake.com)
@@ -73,6 +74,6 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 
 ## 📚 Currently learning
 
-SQL window functions · Docker · Grafana and Loki · AWS CloudWatch Logs Insights · n8n · API security (OAuth, JWT)
+SQL window functions · AWS CloudWatch · OpenAPI · n8n · Claude API · API security (OAuth, JWT)
 
 <!-- Move a tool from here to "Tools" when a repo shows you use it -->
