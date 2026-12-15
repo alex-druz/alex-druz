@@ -13,7 +13,7 @@ troubleshooting, QA sign-off and production releases.
 ## 🎯 What I do
 
 - **Operator integrations** — 100+ integrations, usually several in parallel, from technical setup to go-live
-- **Troubleshooting** — API, wallet, game launch and configuration issues through logs (AWS Loki, Grafana), browser DevTools and Postman
+- **Troubleshooting** — API, wallet, game launch and configuration issues through logs (Grafana Loki), browser DevTools and Postman
 - **QA process** — cut integration testing from ~3 weeks to 3 days by classifying integrations by type and building a test plan for each
 - **Team** — led a QA team of 2–3 engineers, mentored a junior QA who grew to senior level, built an onboarding plan (4 weeks instead of 2 months)
 - **AI & automation** — led a 6-person team to 2nd place in an internal AI hackathon with my idea: an n8n Slack assistant (RAG) that answers integration questions from approved docs
@@ -29,8 +29,7 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 | [sql-practice](https://github.com/alex-druz/sql-practice) | PostgreSQL tasks on an iGaming wallet database: joins, aggregations, `HAVING`; every query checked against its expected result in GitHub Actions. Next: balance reconciliation, duplicate transactions, window functions | ✅ v1 live |
 | [playwright-tests](https://github.com/alex-druz/playwright-tests) | Playwright tests in TypeScript: 13 API tests for the wallet mock (HMAC signing, idempotency, refunds, timeouts) and 8 UI tests with Page Objects on a demo shop (login, cart, checkout totals); screenshot, video and trace on failure; all in GitHub Actions | ✅ v1 live |
 | [wallet-monitoring](https://github.com/alex-druz/wallet-monitoring) | Troubleshooting the wallet through logs: the wallet and a fake game provider (timeouts, 500s, retries, a rotated secret) in Docker Compose; Grafana Alloy → Loki → a Grafana dashboard; 4 incident write-ups from real logs (symptom → LogQL query → cause → action); the same queries for AWS CloudWatch Logs Insights; CI starts the whole stack and checks the logs arrive | ✅ v1 live |
-| [wallet-adapter](https://github.com/alex-druz/wallet-adapter) | An integration adapter in TypeScript (Fastify): the game calls one wallet API, and a connector per operator translates it to that operator's amounts, error codes and signing. Done so far: money kept in integer cents, tested | 🚧 in progress |
-| `integration-playbook` | How to onboard an operator: OpenAPI spec of the wallet, sequence diagrams, error codes, onboarding checklist and an incident runbook | 📋 planned |
+| [wallet-adapter](https://github.com/alex-druz/wallet-adapter) | An integration adapter in TypeScript (Fastify): the game calls one wallet API, and a connector per operator translates it to that operator's amounts, error codes and signing. Done so far: money in integer cents, one set of error codes, reading operator A's answers. Next: signed calls over HTTP, a second operator, retries and refunds, an OpenAPI spec and an onboarding checklist | 🚧 in progress |
 | `n8n-workflows` | Automation around the wallet: a scheduled balance reconciliation report, alerts when timeouts grow | 📋 planned |
 | `ai-qa-tools` | AI helpers with the Claude API: explain a failed round from its logs, draft test cases from the OpenAPI spec, answer integration questions from the docs (RAG) | 📋 planned |
 
