@@ -13,7 +13,7 @@ troubleshooting, QA sign-off and production releases.
 ## 🎯 What I do
 
 - **Operator integrations** — 100+ integrations, usually several in parallel, from technical setup to go-live
-- **Troubleshooting** — API, wallet, game launch and configuration issues through logs (Grafana Loki), browser DevTools and Postman
+- **Troubleshooting** — API, wallet, game launch and configuration issues through logs (AWS CloudWatch, Grafana), browser DevTools and Postman
 - **QA process** — cut integration testing from ~3 weeks to 3 days by classifying integrations by type and building a test plan for each
 - **Team** — led a QA team of 2–3 engineers, mentored a junior QA who grew to senior level, built an onboarding plan (4 weeks instead of 2 months)
 - **AI & automation** — led a 6-person team to 2nd place in an internal AI hackathon with my idea: an n8n Slack assistant (RAG) that answers integration questions from approved docs
@@ -77,6 +77,6 @@ Small, working projects around one idea: **a mock iGaming wallet API and everyth
 
 ## 📚 Currently learning
 
-SQL window functions · AWS CloudWatch · OpenAPI · n8n · Claude API · API security (OAuth, JWT)
+SQL window functions · OpenAPI · n8n · Claude API · API security (OAuth, JWT)
 
 <!-- Move a tool from here to "Tools" when a repo shows you use it -->
