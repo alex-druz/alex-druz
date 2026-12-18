@@ -3,7 +3,7 @@
 **Integration Engineer & QA Lead in iGaming** · Poland (remote)
 
 I connect casino games to operator platforms on the game provider (RGS) side.
-Nearly 9 years in software testing and QA, 3.5 of them in iGaming: technical setup, API testing,
+9+ years in software testing and QA, 4 of them in iGaming: technical setup, API testing,
 troubleshooting, QA sign-off and production releases.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-alex--druz-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alex-druz/)
