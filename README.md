@@ -1,4 +1,4 @@
-# Hi, I'm Alex Druz 👋
+# Hi, I'm Alex 👋
 
 **Integration Engineer & QA Lead in iGaming** · Poland (remote)
 
